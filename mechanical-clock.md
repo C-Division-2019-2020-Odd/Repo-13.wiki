@@ -9,7 +9,3 @@ Welcome to the Repo-13 wiki!
 | Raghavendra | Mechanical |
 | Adarsh      | Mechanical |
 | Anup        | Mechanical |
- 
-
-
-https://www.kletech.ac.in/
