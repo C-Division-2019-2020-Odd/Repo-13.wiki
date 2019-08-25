@@ -2,5 +2,6 @@
 
 
 IMAGE edited by A.L.Goral using ADOBE Photoshop software / 
-background image:-William Justen De Vasconcellos @avenida sernambetica-BRAZIL(2017),www.unsplash.com-
- [BACKGROUND IMAGE](https://unsplash.com/photos/QTIugFX1Gug)
+background image:-William Justen De Vasconcellos @avenida sernambetica-BRAZIL(2017), www.unsplash.com.      
+
+[BACKGROUND IMAGE](https://unsplash.com/photos/QTIugFX1Gug)
