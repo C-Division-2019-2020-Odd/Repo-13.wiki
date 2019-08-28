@@ -12,5 +12,8 @@ Every mechanical clock needs energy in order to run. Winding your clock actually
 ### ALL MECHANISMS
 #### 1. Source of energy:-
 By winding end of a wire to the shaft and other end to the weight ,the gravitational energy can be converted to torque which intern will be used to run the clock mechanism. 
+![energy mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-5.gif)
+
+
 
 
