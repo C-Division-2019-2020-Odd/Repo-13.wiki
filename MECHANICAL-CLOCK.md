@@ -1,0 +1,9 @@
+# MECHANICAL CLOCK
+need statement [^].
+***
+### WHAT EXACTLY IS IT??
+**Mechanical clock** is basically a device which measures time or duration of time between any events or actions with the help of a system of elements that interact on mechanical principles and processes.The mechanical clock contains an mechanism which oscillates and marks the time and an escapement mechanism is used to counts its beats.
+![illustration of a clock and Cutaway drawing of clock, with parts labeled](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-1-2.jpg)
+
+### HOW IT WORKS ??
+Every mechanical clock needs energy in order to run. Winding your clock actually winds an internal main spring — and when the main spring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement. The escapement regulates the release of stored energy into a predictable curve, which translates into the motion of the hands around the dial. The final element in the escapement is an oscillator, usually a balance wheel or pendulum. The rate of the oscillator is constant, resulting in the controlled release of the energy stored in the mainspring (or, in the case of larger clocks, the gravitational pull on a weight). Each swing of the pendulum or balance wheel releases a tooth on the escapement’s gear, which allows the clock’s gear train to advance by a fixed amount, moving the clock’s hands forward at a steady rate.
