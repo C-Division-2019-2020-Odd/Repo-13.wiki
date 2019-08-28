@@ -3,28 +3,53 @@ need statement [^].
 ***
 ### WHAT EXACTLY IS IT??
 **Mechanical clock** is basically a device which measures time or duration of time between any events or actions with the help of a system of elements that interact on mechanical principles and processes.The mechanical clock contains an mechanism which oscillates and marks the time and an escapement mechanism is used to counts its beats.
-![illustration of a clock and Cutaway drawing of clock, with parts labeled](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-1-2.jpg)[FIG-1]mechanical clock illustration[1]
+![illustration of a clock and Cutaway drawing of clock, with parts labeled](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-1-2.jpg)[FIG-1] mechanical clock illustration [1]
+
+***
+
 
 ### HOW IT WORKS ??
 Every mechanical clock needs energy in order to run. Winding your clock actually winds an internal main spring — and when the main spring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement. The escapement regulates the release of stored energy into a predictable curve, which translates into the motion of the hands around the dial. The final element in the escapement is an oscillator, usually a balance wheel or pendulum. The rate of the oscillator is constant, resulting in the controlled release of the energy stored in the mainspring (or, in the case of larger clocks, the gravitational pull on a weight). Each swing of the pendulum or balance wheel releases a tooth on the escapement’s gear, which allows the clock’s gear train to advance by a fixed amount, moving the clock’s hands forward at a steady rate.[2]
-![mechanism of a mechanical clock.](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-3-4.jpg)[FIG-2]clock mechanism[3]
+![mechanism of a mechanical clock.](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-3-4.jpg)[FIG-2] clock mechanism [3]
+
+***
+
 
 ### ALL MECHANISMS
-#### 1. Source of energy:-
+####** 1. Source of energy:-**
 By winding end of a wire to the shaft and other end to the weight ,the gravitational energy can be converted to torque which intern will be used to run the clock mechanism. 
 
-![energy mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-5.gif)[FIG-3]GRAVITATION[4]
+![energy mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-5.gif)[FIG-3] GRAVITATION [4]
 
-2. control the rotation:-
+#### **2. Control the rotation:-**
 By using escapement mechanism we can control the rotation of shaft . This consists of a crown wheel (i.e., a gearwheel shaped like a crown) driven by a weight and repeatedly checked by the action of a pair of metal pallets that alternately stop successive teeth. The pallets are mounted on a vertical shaft (the verge), and their speed of oscillating back and forth is controlled by a crossbar at the top (the foliot) with two small weights; moving the weights outward from the shaft slows the oscillations.
 
-![escapement mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-6.jpg)[FIG-4]ESCAPE MECHANISM[5]
+![escapement mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-6.jpg)[FIG-4] ESCAPE MECHANISM [5]
 
-3. accurate rotation of hands:-
+#### **3. Accurate rotation of hands:-**
 We can accurately rotate the hands as required ,by optimising gears with perfect radius and number of teeth using proper formulaes to calculate.
 
 
-![gear mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-7.jpg)[FIG-5]GEAR MECHANISM[6]
+![gear mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-7.jpg)[FIG-5] GEAR MECHANISM [6]
+
+***
+
+
+### REFERENCES:-
+[1]JOSEPH RIVERA, Cutaway drawing of pocketwatch, with parts labeled/Cutaway drawing of pocketwatch, with parts labeled,1909,123rf.com. (edited in GIMP software).
+
+[2]how-does-a-mechanical-clock-work, www.CHELSEA CLOCKS.COM-[ ARTICLE](https://www.chelseaclock.com/blog/how-does-a-mechanical-clock-work)
+
+[3]britannica enclyopedia,britannica.inc/2007-2008,  [FIG-2](https://kids.britannica.com/kids/assembly/view/195315)
+
+[4]how-pendulum-clocks-work, www.explain_the_stuff.com, [FIG-3](https://www.explainthatstuff.com/how-pendulum-clocks-work.html)
+
+[5]getting-technical-swiss-lever-escap, www.watchfinder.com ,[FIG-4](https://www.watchfinder.co.uk/articles/getting-technical-swiss-lever-escap)
+
+[6]designing-and-building-a-wooden-mechanical-clock/, www.hackday.com ,[FIG-5](https://hackaday.com/2013/03/19/C/).
+
+***
 
 
 
+# _**THANK YOU FOR VISITING OUR PAGE.**_
