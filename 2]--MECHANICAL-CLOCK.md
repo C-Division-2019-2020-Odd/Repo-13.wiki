@@ -9,3 +9,8 @@ need statement [^].
 Every mechanical clock needs energy in order to run. Winding your clock actually winds an internal main spring — and when the main spring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement. The escapement regulates the release of stored energy into a predictable curve, which translates into the motion of the hands around the dial. The final element in the escapement is an oscillator, usually a balance wheel or pendulum. The rate of the oscillator is constant, resulting in the controlled release of the energy stored in the mainspring (or, in the case of larger clocks, the gravitational pull on a weight). Each swing of the pendulum or balance wheel releases a tooth on the escapement’s gear, which allows the clock’s gear train to advance by a fixed amount, moving the clock’s hands forward at a steady rate.[2]
 ![mechanism of a mechanical clock.](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-3-4.jpg)[FIG-2][3]
 
+### ALL MECHANISMS
+#### 1. Source of energy:-
+By winding end of a wire to the shaft and other end to the weight ,the gravitational energy can be converted to torque which intern will be used to run the clock mechanism. 
+
+
