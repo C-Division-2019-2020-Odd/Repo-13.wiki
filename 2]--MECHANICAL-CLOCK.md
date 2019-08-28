@@ -13,16 +13,18 @@ Every mechanical clock needs energy in order to run. Winding your clock actually
 #### 1. Source of energy:-
 By winding end of a wire to the shaft and other end to the weight ,the gravitational energy can be converted to torque which intern will be used to run the clock mechanism. 
 
-![energy mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-5.gif)[FIG-3]gravitation to torque[4]
+![energy mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-5.gif)[FIG-3]GRAVITATION[4]
 
 2. control the rotation:-
 By using escapement mechanism we can control the rotation of shaft . This consists of a crown wheel (i.e., a gearwheel shaped like a crown) driven by a weight and repeatedly checked by the action of a pair of metal pallets that alternately stop successive teeth. The pallets are mounted on a vertical shaft (the verge), and their speed of oscillating back and forth is controlled by a crossbar at the top (the foliot) with two small weights; moving the weights outward from the shaft slows the oscillations.
 
-![escapement mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-6.jpg)[FIG-4]escape mechanism[5]
+![escapement mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-6.jpg)[FIG-4]ESCAPE MECHANISM[5]
 
 3. accurate rotation of hands:-
 We can accurately rotate the hands as required ,by optimising gears with perfect radius and number of teeth using proper formulaes to calculate.
 
+
+![gear mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-7.jpg)[FIG-5]GEAR MECHANISM[6]
 
 
 
