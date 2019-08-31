@@ -1,7 +1,3 @@
-# **OUR PROJECT**
-## CASE STUDY :-
-
-***
 
 
 ## OBJECTIVES:-
