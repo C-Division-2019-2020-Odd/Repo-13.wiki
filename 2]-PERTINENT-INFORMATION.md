@@ -17,9 +17,9 @@ Every mechanical clock needs energy in order to run. Winding your clock actually
 
 ### ALL MECHANISMS
 **1. Source of energy:-**
-By winding end of a wire to the shaft and other end to the weight ,the gravitational energy can be converted to torque which intern will be used to run the clock mechanism. 
+Electrical energy will be converted to torque using motor which intern will be used to run the clock mechanism. 
 
-![energy mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-5.gif)[FIG-3] GRAVITATION [4]
+[FIG-3] MOTOR [4]
 
 **2. Control the rotation:-**
 By using escapement mechanism we can control the rotation of shaft . This consists of a crown wheel (i.e., a gearwheel shaped like a crown) driven by a weight and repeatedly checked by the action of a pair of metal pallets that alternately stop successive teeth. The pallets are mounted on a vertical shaft (the verge), and their speed of oscillating back and forth is controlled by a crossbar at the top (the foliot) with two small weights; moving the weights outward from the shaft slows the oscillations.
@@ -42,8 +42,7 @@ We can accurately rotate the hands as required ,by optimising gears with perfect
 
 [3]britannica enclyopedia,britannica.inc/2007-2008,  [FIG-2](https://kids.britannica.com/kids/assembly/view/195315)
 
-[4]how-pendulum-clocks-work, www.explain_the_stuff.com, [FIG-3](https://www.explainthatstuff.com/how-pendulum-clocks-work.html)
-
+[4]From PBD Document /Enggineering exploration department/ KLE tech. 
 [5]getting-technical-swiss-lever-escap, www.watchfinder.com ,[FIG-4](https://www.watchfinder.co.uk/articles/getting-technical-swiss-lever-escap)
 
 [6]designing-and-building-a-wooden-mechanical-clock/, www.hackday.com ,[FIG-5](https://hackaday.com/2013/03/19/C/).
