@@ -19,7 +19,7 @@ Every mechanical clock needs energy in order to run. Winding your clock actually
 **1. Source of energy:-**
 Electrical energy will be converted to torque using motor which intern will be used to run the clock mechanism. 
 
-[FIG-3] MOTOR [4]
+![geared motor-30 rpm](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/motor.jpg)[FIG-3] MOTOR [4]
 
 **2. Control the rotation:-**
 By using escapement mechanism we can control the rotation of shaft . This consists of a crown wheel (i.e., a gearwheel shaped like a crown) driven by a weight and repeatedly checked by the action of a pair of metal pallets that alternately stop successive teeth. The pallets are mounted on a vertical shaft (the verge), and their speed of oscillating back and forth is controlled by a crossbar at the top (the foliot) with two small weights; moving the weights outward from the shaft slows the oscillations.
@@ -31,6 +31,12 @@ We can accurately rotate the hands as required ,by optimising gears with perfect
 
 
 ![gear mechanism](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/img-7.jpg)[FIG-5] GEAR MECHANISM [6]
+
+**4.Automation of light inside clock:-**
+We can turn off/on the lights using a ldr light sensor module with respect to the darkness in the surroundings.
+
+
+
 
 ***
 
