@@ -1,5 +1,6 @@
 # MECHANICAL CLOCK
-need statement [^].
+_**Need statement**_-An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology.
+.
 ***
 ### WHAT EXACTLY IS IT??
 **Mechanical clock** is basically a device which measures time or duration of time between any events or actions with the help of a system of elements that interact on mechanical principles and processes.The mechanical clock contains an mechanism which oscillates and marks the time and an escapement mechanism is used to counts its beats.
@@ -35,6 +36,7 @@ We can accurately rotate the hands as required ,by optimising gears with perfect
 **4.Automation of light inside clock:-**
 We can turn off/on the lights using a ldr light sensor module with respect to the darkness in the surroundings.
 
+![LDR light sensor module.](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/ldr-light-sensor.jpg)[FIG 6] [7]
 
 
 
@@ -52,7 +54,7 @@ We can turn off/on the lights using a ldr light sensor module with respect to th
 [5]getting-technical-swiss-lever-escap, www.watchfinder.com ,[FIG-4](https://www.watchfinder.co.uk/articles/getting-technical-swiss-lever-escap)
 
 [6]designing-and-building-a-wooden-mechanical-clock/, www.hackday.com ,[FIG-5](https://hackaday.com/2013/03/19/C/).
-
+[7] robotic-bd official website ,[[FIG 6]](https://roboticbd.com/home/19-ldr-light-sensor.html)
 ***
 
 
