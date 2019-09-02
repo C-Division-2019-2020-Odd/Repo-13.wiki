@@ -2,13 +2,17 @@
 
 ## OBJECTIVES:-
 
-1]It should make use of Gravitational poential energy as energy source.
+OBJECTIVES: -
+* The materials used should be of good quality.
+* It should be able to place on a surface as well as on a wall.
+* The clock should be as silent as possible as possible.
+* The clock should work on electrical energy.
 
-2]It should contain hour, minute and second hand.
+**Pair wise comparison chart:-**
+|GOALS          |Energy source  |Material  |Silent  |Placing ability  |Score  |
+|---------------|---------------|----------|--------|-----------------|-------|
+| Energy source | ****          | 1        | 1      | 1               |  3    |
 
-3]Body should be made up of wood.
-
-4]It should be as slient as possible.
 
 **Problem Definition version 1:**
 We have to design a mechanical clock which makes use of gravitational potential energy to work.It should consist hour, minute and second hand to show time. Wood should be used to make much of the parts of the clock .The clock must be optimised to make as slient as possible.
