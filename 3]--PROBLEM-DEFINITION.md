@@ -98,10 +98,16 @@ Design a mechanical clock which should make use of the electrical energy. The cl
 ## FUNCTIONS:-
 
 1.It must show time accurately.
+
 2.It must show hours in the form of Hand direction.
+
+
 3.it must show minutes in the form of hand direction.
+
 4.it must show seconds in the form of scrolling digits.
+
 5.It must turn on lights automatically when its dark.
+
 6.it must have system to adjust time.
 
 
