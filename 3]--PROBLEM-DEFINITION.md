@@ -84,9 +84,13 @@ Design a mechanical clock which should make use of the electrical energy. The cl
 ## CONSTRAINTS:-
 
 1.It length should be maximum 70 cms .
+
 2.Its cost must not exceed the budget of Rs.3500.
+
 3.Its breadth should be maximum 70 cms.
+
 4.Its height should be maximum 120cms. 
+
 5. Clock should not make an error more than +10 secs per day. 
 
 **Problem Definition version 2:**
