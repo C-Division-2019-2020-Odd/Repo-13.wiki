@@ -1,4 +1,8 @@
 ## CASE STUDY -
+
+## Need statement:-
+An old watch manufacturer wants to install a unique clock in the lounge of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology. 
+
 ## Conversations:-
 Q1.What energy do you want the clock work on ?	
 
