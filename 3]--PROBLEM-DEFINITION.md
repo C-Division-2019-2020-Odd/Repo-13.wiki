@@ -5,120 +5,100 @@ Q1.What energy do you want the clock work on ?
 ANSWER-**Electrical-Objective.**
 
 
-Q2.What material should be used to make this clock?
+Q2.Should it make any sound or should it be silent? (eg: -sound of pendulum)
 	
-ANSWER-**Good quality materials-Objective.**
+ANSWER-**Silent**
 
 
-Q3.Should it make any sound or should it be silent? 
+Q3.Where will the clock be placed?
+       (on the table or on the wall) 
+
 	
-ANSWER-**As silent as possible-Objective.**
+ANSWER-**On a surface.**
 
 
-Q4.Where will the clock be placed?
-
-ANSWER-**On a surface as well on a wall-Objective.**
+Q4.What difference will you expect from the normal clock?
 
 
-Q5.What extra features it should have?	
-
-ANSWER-**The light inside clock should lit when its dark-Function.**
+ANSWER-**It should show time digitally.**
 
 
-Q6.What difference will you expect from the normal clock?
+Q5.What should be the size or volume of this clock?
+
+ANSWER-**60*75*60 cm**
+
+
+Q6.What is the budget of this project or clock?
 	
-ANSWER-**It should show time in the form of hour/minute hands and scrolling digits-Function.**
+ANSWER-**Rs.4000**
 
 		
-Q7.how can be the time adjusted?	
+Q7.How much should it weigh?	
 
-ANSWER-**It must have a system to adjust time-Function.**
+ANSWER-**4 Kg**
 
-Q8.What should be the size or volume of this clock?
 
-ANSWER-**L-70cm**
-
-**B-70 cms**
-
-**H-120cms-Constraint.**
-
-Q9.What is the budget of this project or clock?	
-
-ANSWER-**3500 rs-Constraint.**
-
-Q10.What should be its main objective?
-	
-ANSWER-**It must show time accurately-Function.**
- 
 
 ## OBJECTIVES:-
 
-* The materials used should be of good quality.
-* It should be able to place on a surface as well as on a wall.
-* The clock should be as silent as possible as possible.
-* The clock should work on electrical energy.
+* It must have provision to place on a surface.
+* The clock should be silent. (as much as possible).
+* The clock should make use digital technology.
+* The clock should be reliable.
+
 
 **Pair wise comparison chart:-**
 
-| GOALS         | Energy source | Material | Silent | Placing ability | Score |
+| GOALS         | Table mounted | Silent   | Digital tech | Reliability |Score |
 |---------------|---------------|----------|--------|-----------------|-------|
-| Energy source | ****          | 1        | 1      | 1               |  3    |
-| Material      | 0             | ****     | 1      | 1               |  2    |
-| Silent        | 0             | 0        | ****   | 1               |  1    |
-| Placing ability | 0           | 0        | 0      | 0               |  0    |
+| Table mounted  | ****          | 0        | 1      | 1               |  2    |
+| Silent  | 1            | ****     | 1      | 1               |  3   |
+|Digital tech  | 0             | 0        | ****   | 1               |  1    |
+| Reliability | 0           | 0        | 0      | 0               |  0    |
 
 
 **OBJECTIVES:- (priority-wise)**
-1. The clock should work on electrical energy.
-2. The materials used should be of good quality.
-3. The clock should be as silent as possible as possible.
-4. It should be able to place on a surface as well as on a wall.
-
+1. The clock should be silent. (as much as possible).
+2. It must have provision to place on a surface.
+3. The clock should be made of digital technology.
+4. The clock should be reliable.
 
 
 
 **Problem Definition version 1:**
-Design a mechanical clock which should make use of the electrical energy. The clock is to be made of good quality materials. Clock should be as slient as possible. The design of  the clock should give a ability to be placed on a surface as well as on a wall.
-
+Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital technology. The clock should be reliable.
 ***
 ## CONSTRAINTS:-
 
-1.It length should be maximum 70 cms .
+* Its volume should be 60*75*60 cm.
+* Its cost must not exceed the budget of Rs.4000.
+* Its body must be made of wood.
+* It should weigh less than 4 kg.
 
-2.Its cost must not exceed the budget of Rs.3500.
-
-3.Its breadth should be maximum 70 cms.
-
-4.Its height should be maximum 120cms. 
-
-5. Clock should not make an error more than +10 secs per day. 
 
 **Problem Definition version 2:**
-Design a mechanical clock which should make use of the electrical energy. The clock is to be made of good quality materials. Clock should be as slient as possible. The design of  the clock should give a ability to be placed on a surface as well as on a wall. Per unit of clock must be within 3500 rs of budget. The length , breadth and height must be within 70cms,70cms and 120cms respectively. Clock must not show an error more  than  of 10 secs per day.
+Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital technology. The clock should be reliable.Its volume should be 60*75*60 cm.Its cost must not exceed the budget of Rs.4000.Its body must be made of wood.It should weigh less than 4 kg.
+
 
 
 
 ***
 ## FUNCTIONS:-
 
-1.It must show time accurately.
+* It has to show time digitally.
+* It must show time in the pattern of 24 hours.
+* It must have a system to adjust or rearrange the time.
+* It must beep after every hour.
+* It must have feature to set alarm, timer and stopwatch. 
+* It must have a system to record the readings of timer and stopwatch.
 
-2.It must show hours in the form of Hand direction.
-
-
-3.it must show minutes in the form of hand direction.
-
-4.it must show seconds in the form of scrolling digits.
-
-5.It must turn on lights automatically when its dark.
-
-6.it must have system to adjust time.
 
 
 ***
 ## FINAL* -PROBLEM DEFINITION:- 
 **(version 3)**
-Design a mechanical clock which should make use of the electrical energy. The clock is to be made of good quality materials. Clock should be as slient as possible. The design of  the clock should give a ability to be placed on a surface as well as on a wall. Per unit of clock must be within 3500 rs of budget. The length , breadth and height must be within 70cms,70cms and 120cms respectively. It must show the time accurately .The hours and minutes must be indicated using Hands and the seconds must be shown using scrolling digits. It must turn on ligits automatically when its dark. It must have a system to adjust Time.
+Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital technology. The clock should be reliable.Its volume should be 60*75*60 cm.Its cost must not exceed the budget of Rs.4000.Its body must be made of wood.It should weigh less than 4 kg.It has to show time digitally. It must show time in the pattern of 24 hours. It must have a system to adjust or rearrange the time. It must beep after every hour. It must have feature to set alarm, timer and stopwatch. It must have a system to record the readings of timer and stopwatch.
+
 
 
 ***
