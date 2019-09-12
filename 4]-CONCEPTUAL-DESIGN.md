@@ -19,3 +19,8 @@ Design a clock which should be silent as much as possible.It must have provision
 ![THE BLACK BOX](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/rev-3.jpg)
 
 
+***
+## Functions-
+
+
+
