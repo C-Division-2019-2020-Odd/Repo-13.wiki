@@ -29,7 +29,7 @@ ANSWER-**It should show time digitally.**
 
 Q5.What should be the size or volume of this clock?
 
-ANSWER-**60*75*60 cm**
+ANSWER-**60x75x60 cm**
 
 
 Q6.What is the budget of this project or clock?
@@ -47,30 +47,30 @@ ANSWER-**4 Kg**
 
 * It must have provision to place on a surface.
 * The clock should be silent. (as much as possible).
-* The clock should make use digital technology.
+* The clock should make use digital and mechanical technology.
 * The clock should be reliable.
-
+ 
 
 **Pair wise comparison chart:-**
 
-| GOALS         | Table mounted | Silent   | Digital tech | Reliability |Score |
+| GOALS         | Table mounted | Silent   | Digi and mech tech | Reliability |Score |
 |---------------|---------------|----------|--------|-----------------|-------|
 | Table mounted  | ****          | 0        | 1      | 1               |  2    |
 | Silent  | 1            | ****     | 1      | 1               |  3   |
-|Digital tech  | 0             | 0        | ****   | 1               |  1    |
+|Digi and mech tech  | 0             | 0        | ****   | 1               |  1    |
 | Reliability | 0           | 0        | 0      | 0               |  0    |
 
 
 **OBJECTIVES:- (priority-wise)**
 1. The clock should be silent. (as much as possible).
 2. It must have provision to place on a surface.
-3. The clock should be made of digital technology.
+3. The clock should be made of digital and mechanical technology.
 4. The clock should be reliable.
 
 
 
 **Problem Definition version 1:**
-Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital technology. The clock should be reliable.
+Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital and mechanical technology. The clock should be reliable.
 ***
 ## CONSTRAINTS:-
 
@@ -81,7 +81,7 @@ Design a clock which should be silent as much as possible.It must have provision
 
 
 **Problem Definition version 2:**
-Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital technology. The clock should be reliable.Its volume should be 60x75x60 cm.Its cost must not exceed the budget of Rs.4000.Its body must be made of wood.It should weigh less than 4 kg.
+Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital and mechanical technology. The clock should be reliable.Its volume should be 60x75x60 cm.Its cost must not exceed the budget of Rs.4000.Its body must be made of wood.It should weigh less than 4 kg.
 
 
 
@@ -89,7 +89,7 @@ Design a clock which should be silent as much as possible.It must have provision
 ***
 ## FUNCTIONS:-
 
-*  It has to show time digitally.
+*  It has to show time digitally and analogically.
 *  It must have feature to set alarm, timer and stopwatch. 
 *  It must have a system to adjust or rearrange the processes(set,reset,stop and start).
 *  It must display the time remaining or time elapsed.
@@ -101,7 +101,7 @@ Design a clock which should be silent as much as possible.It must have provision
 ***
 ## FINAL* -PROBLEM DEFINITION:- 
 **(version 3)**
-Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital technology. The clock should be reliable.Its volume should be 60x75x60 cm.Its cost must not exceed the budget of Rs.4000.Its body must be made of wood.It should weigh less than 4 kg.It has to show time digitally. It must have feature to set alarm, timer and stopwatch. The clock must have a system to adjust or rearrange the processes (set,reset,stop and start) .It must display the time remaining or time elapsed. It must indicate the background running processes. It must beep after every hour.
+Design a clock which should be silent as much as possible.It must have provision to place on a surface.The clock should be made of digital and mechanical technology. The clock should be reliable.Its volume should be 60x75x60 cm.Its cost must not exceed the budget of Rs.4000.Its body must be made of wood.It should weigh less than 4 kg.It has to show time digitally and analogically. It must have feature to set alarm, timer and stopwatch. The clock must have a system to adjust or rearrange the processes (set,reset,stop and start) .It must display the time remaining or time elapsed. It must indicate the background running processes. It must beep after every hour.
 
 
 
