@@ -36,7 +36,7 @@ Design a clock which should be silent as much as possible.It must have provision
 ***
 ## MORPHOLOGICAL CHART:-
 
-![morphological chart](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/2456%20-%20Copy.JPG)
+![MORPHOLOGY CHART](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/kempanna.jpg)
 
 
 ***
