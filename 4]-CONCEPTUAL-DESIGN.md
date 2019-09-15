@@ -5,16 +5,7 @@ Design a clock which should be silent as much as possible.It must have provision
 ***
 ## I/O -
 
-|**INPUT**|**OUTPUT**|
-|-----|------|
-|Electricity|Current time|
-|Instructions (program)|Sound|
-|Input to set,reset,start and stop processes|time elapsed/remaining|
-|data of time|background processes indication|
-|Mode setting|   --   |
 
-
-***
 ## Black Box -
 ![THE BLACK BOX](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/rev-3.jpg)
 
