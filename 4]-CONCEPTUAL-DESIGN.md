@@ -33,7 +33,7 @@ Design a clock which should be silent as much as possible.It must have provision
 ***
 ## FUNCTIONAL TREE -
 
-![FUNCTIONAL TREE](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/REVES-21.jpg)
+
 
 
 ***
@@ -52,8 +52,8 @@ Design a clock which should be silent as much as possible.It must have provision
 
 ## SUBSYSTEMS :
 
-![SUBSYSTEMS](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/REVES-21%20-%20Copy%20-%20Copy.jpg)
 
+![functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/adv2.jpg)
 
 
 
