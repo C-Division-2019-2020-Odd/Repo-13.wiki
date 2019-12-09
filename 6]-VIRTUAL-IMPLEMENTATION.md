@@ -9,16 +9,7 @@
 ### 3]ROLLER
 ![ROLLER](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/ROLLER.jpg)
 
-### 4]BUZZER
-![BUZZER](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/BUZZER.jpg)
-
-### 5]BUTTON
-![BUTTON](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/BUTTON.jpg)
-
-### 6] 7 segment LEDs
-![LEDs](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/LEDs.jpg)
-
-### 7] ASSEMBLY
+### 4] ASSEMBLY
 ![ASSEMBLY](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/ASSEMBLY.jpg)
 
 
@@ -36,9 +27,9 @@
 |2|Arduino MEGA 2560 |1|
 |3|Adapter |1|
 |4|Breadboard|1|
-|5|Seven segment LED display |2|
+|5|PVC pipes|-|
 |6|Steppermotor driver |4|
-|7|Push button |3|
+|7|acrylic sheets |-|
 |8|Foam sheets |-|
 |9|Screws |-|
 |10|M-F/F-F/M-M wires |-|
