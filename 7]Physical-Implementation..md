@@ -11,4 +11,5 @@
 
 # Image of building phase.
 1] ![roller](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/clock3.jpeg)
-2] 
+2] ![boxready](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/clock2.jpeg)
+3] 
