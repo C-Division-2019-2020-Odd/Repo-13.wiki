@@ -10,3 +10,5 @@
 |6|19-11-19|aluminium c-clamp|20" (5 cm)|
 
 # Image of building phase.
+1] ![roller](https://github.com/C-Division-2019-2020-Odd/Repo-13/blob/master/clock3.jpeg)
+2] 
