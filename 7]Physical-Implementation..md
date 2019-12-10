@@ -8,3 +8,5 @@
 |5|17-11-19|nuts and bolts|M4 (20 mm)|
 |---|---|---|M3 (20 mm)|
 |6|19-11-19|aluminium c-clamp|20" (5 cm)|
+
+# Image of building phase.
